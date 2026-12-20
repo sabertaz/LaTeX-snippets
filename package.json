@@ -35,7 +35,7 @@
     "release": "commit-and-tag-version -s"
   },
   "devDependencies": {
-    "@vscode/vsce": "^3.9.2",
+    "@vscode/vsce": "^4.1.1",
     "commit-and-tag-version": "^13.6.1"
   }
 }
